@@ -26,7 +26,7 @@ Every workout you design starts with `gymlab_workout_interview`: `gymlab_create_
 
 Call `gymlab_workout_interview` without `interview_id`, with whatever the member has already told you in `answers` ("a 45 minute leg workout" is `focus` "legs" and `workout_length` "45 minutes"). Pass the `interview_id` it returns in every later call, and write `answers` in English with digits for numbers, whatever language you speak with the member.
 
-When `open` starts with `focus`, ask one question: is there anything specific they want to train, or should you build an optimal workout for them based on their current strain and recent workouts? Pass what they name as `answers.focus`, or `optimal_focus` true when they leave it to you.
+When `open` starts with `focus`, ask one question: is there anything specific they want to train, or should you build an optimal workout for them based on their current strain and recent workouts? Pass what they name as `focus` in `answers`, or `optimal_focus` true when they leave it to you.
 
 ## 2. Confirm the rest
 
@@ -58,7 +58,7 @@ Once the focus is known, every result carries `recovery`: how the member's muscl
 
 How each `recommendation` shapes the workout is in "Recovery" in `references/workout-design.md`. For a focus the member named, recovery decides how much and how hard, never what they train. When some focus muscles need easing, tell the member once, in one or two sentences, what you will adjust.
 
-**When the interview's `status` is `needs_decision`**, tell the member plainly that every muscle of this focus still needs rest, and ask whether to train something else (pass it as a new `answers.focus`) or keep the focus (pass it in `answers.notes` with how, for example "keep it light"). Do not decide for them.
+**When the interview's `status` is `needs_decision`**, tell the member plainly that every muscle of this focus still needs rest, and ask whether to train something else (pass it as a new `focus` in `answers`) or keep the focus (pass it as `notes` in `answers` with how, for example "keep it light"). Do not decide for them.
 
 **With `optimal_focus`** the member asked you to choose: build on the muscles in `fresh`, keep the `elevated` ones light or out, and avoid repeating what they trained most recently. Tell them in a sentence what you chose and why.
 

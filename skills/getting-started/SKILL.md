@@ -20,11 +20,11 @@ Call these two tools before you write anything, in the same turn:
 
 Then take the first case that applies:
 
-| What the results show                                         | The member's situation                   |
-| ------------------------------------------------------------- | ---------------------------------------- |
-| `preferences` is null, or `preferences.workoutPlanCount` is 0 | No training plan yet (case A).           |
-| `sessions` is empty                                           | A plan, but nothing logged yet (case B). |
-| anything else                                                 | They already train with Gymlab (case C). |
+| What the results show                                 | The member's situation                   |
+| ----------------------------------------------------- | ---------------------------------------- |
+| `preferences` is null, or its `workoutPlanCount` is 0 | No training plan yet (case A).           |
+| `sessions` is empty                                   | A plan, but nothing logged yet (case B). |
+| anything else                                         | They already train with Gymlab (case C). |
 
 Cases B and C read one or two more tools, named below. When you know the member's IANA time zone, pass it as `time_zone` to the tools that take it; do not ask for it only for this message.
 

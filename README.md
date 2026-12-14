@@ -5,8 +5,8 @@ Gymlab account and adds six skills that carry the approach Gymlab's own coach ta
 plans, builds, reviews, logs and adjusts your training the way the app does.
 
 You need a Gymlab account. When you connect, you sign in to Gymlab or create an account on
-Gymlab's own page, and add anything your account is still missing. Setup guide:
-https://www.gymlab.ai/ai-assistants
+Gymlab's own page, and add anything your account is still missing. The
+[setup guide](https://www.gymlab.ai/ai-assistants) has the steps.
 
 ## Skills
 
@@ -30,12 +30,12 @@ https://www.gymlab.ai/ai-assistants
 
 ## What the plugin sends and fetches
 
-The skills are text instructions. The plugin contains no code, scripts, hooks or executables, and
-sends or fetches nothing itself.
+The skills are text instructions. The plugin contains no code and runs nothing on your device, and
+it sends or fetches nothing itself.
 
-Every call goes through the Gymlab connector, the MCP server at https://app.gymlab.ai/mcp, which
-this plugin names in `.mcp.json`. Claude calls it only after you sign in with your Gymlab account,
-and only for your own account. Through it Claude can read your workout plans and workouts, logged
+Every call goes through the Gymlab connector, the MCP server at https://app.gymlab.ai/mcp, which is
+the only server this plugin declares. Claude calls it only after you sign in with your Gymlab
+account, and only for your own account. Through it Claude can read your workout plans and workouts, logged
 sessions, personal records, exercise statistics and strength estimates, muscle strain and recovery,
 your streak, your exercise notes and your training preferences, which include your sex. The plan and
 workout questions also read your age, height and weight, and what you told Gymlab's coach about your equipment, injuries and
@@ -48,30 +48,23 @@ knows about your equipment and injuries where you corrected them. It cannot chan
 sessions. If you connected Hevy to Gymlab, a session you log is also posted to your Hevy account as
 a public workout, as a session logged in the app is.
 
-Gymlab handles this data under its privacy policy: https://www.gymlab.ai/privacy-policy
+Gymlab handles this data under its [privacy policy](https://www.gymlab.ai/privacy-policy).
 
-## Install and connect
+## Connect
 
-1. Install the plugin. It adds the Gymlab connector together with the skills. In Claude Code, run
-   this in a session:
+The plugin brings the Gymlab connector together with the skills.
 
-   ```text
-   /plugin install gymlab --marketplace Pyrean/gymlab-claude-plugin
-   ```
-
-   or, from your shell, `claude plugin install gymlab --marketplace Pyrean/gymlab-claude-plugin`.
-
-2. The first time Claude uses a Gymlab tool, sign in with your Gymlab account and allow access. In
-   Claude Code, run `/mcp` and choose `gymlab` to sign in.
-3. Ask, for example, "Help me create a new workout plan", "What should I train today?" or "How is
+1. The first time Claude uses a Gymlab tool, sign in with your Gymlab account and allow access.
+2. Ask, for example, "Help me create a new workout plan", "What should I train today?" or "How is
    my training going?"
 
 To disconnect, remove the plugin or its connector in Claude.
 
 ## Support
 
-https://www.gymlab.ai/support
+[Gymlab support](https://www.gymlab.ai/support)
 
 ## License
 
-Proprietary, see `LICENSE`. Terms of Service: https://www.gymlab.ai/terms-of-service
+Proprietary. Your use of Gymlab is governed by the
+[Terms of Service](https://www.gymlab.ai/terms-of-service).

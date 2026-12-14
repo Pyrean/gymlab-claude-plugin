@@ -42,7 +42,7 @@ Leave out every target the type does not measure: the save tools refuse one, for
 
 ## Notes and instructions
 
-An exercise's `instructions` and `notes` are for this workout only: tempo, pauses, range of motion, the side to start on, which sets are warm-ups. Leave them out when there is nothing specific to say. Do not explain how to perform the exercise: Gymlab shows each exercise's own guide.
+An exercise's `instructions` and `notes` are for this workout only: tempo, pauses, range of motion, the side to start on. Leave them out when there is nothing specific to say. Do not explain how to perform the exercise: Gymlab shows each exercise's own guide.
 
 ## An exercise that is not in the library
 

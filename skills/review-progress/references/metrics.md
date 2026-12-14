@@ -33,7 +33,7 @@ Other fields of `gymlab_get_strain`: `relative_set_index` is the muscle's sets i
 
 ## Strength estimates
 
-`gymlab_get_exercise` and `gymlab_list_exercise_stats` return `stats.currentEstimatedOneRepMax`:
+`gymlab_get_exercise` and `gymlab_list_exercise_stats` return `currentEstimatedOneRepMax` in `stats`:
 
 Today's estimate of the member's one-rep max, in kilograms, with its 90% range from lowKg to highKg. Use it, and say it is an estimate, when the member asks how strong they are now. null when Gymlab has no estimate for this exercise.
 

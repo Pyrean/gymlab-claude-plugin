@@ -88,9 +88,9 @@ Do not stack both: a muscle warmed up once is warmed up.
 
 ## Warm-up, working, back-off and drop sets
 
-The save tools take no set type, so a set's purpose shows in its weight, its `target_rpe` and its place in the order; say which sets are warm-ups in the exercise's `notes` when it is not obvious. Drops are the one exception: they go in their set's `drops`.
+Mark each warm-up set with `set_type: "warmup"`; every other set is a training set, and a back-off set shows its purpose in its weight, its `target_rpe` and its place in the order. Drops go in their set's `drops`.
 
-- **Warm-up sets** — ramping toward working weight, RPE 4-6, never to failure.
+- **Warm-up sets** — ramping toward working weight, each lighter than the first working set, never to failure, at `target_rpe` 6 or lower: 6 unless a lighter set is meant. A warm-up above 6 is saved as a training set. Warm-ups are numbered among themselves and not counted as sets.
 - **Working sets** — the training stimulus, and what progressive overload is tracked on, RPE 7-9. Most sets are working sets.
 - **Back-off sets** — reduced-intensity volume after heavy work, RPE 5-7, at 40-60% of the working weight.
 - **Drops** — a continuation of the set before them, not sets of their own: straight after that set, with no rest, the member lowers the weight and keeps going close to failure. A drop set is that set plus 1 to 3 drops in its `drops`, each about 20-30% lighter than the part before, and counts as one set. A drop needs `target_reps` (`target_duration_secs` on `weighted_time`) and a concrete `target_weight_kg` like every set, and takes no `target_rpe`: the set's is its effort before the first drop. Only `weighted_reps` and `weighted_time` exercises take drops, never a warm-up set.
